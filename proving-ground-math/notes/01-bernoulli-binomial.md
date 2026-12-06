@@ -1,5 +1,7 @@
 # 単元 1：ベルヌーイ分布と二項分布 — 「合否 1 ビット」から誤差棒と必要件数が生まれるまで
 
+この単元のまとめ（考え方の核、Proving Ground での使われ方、なぜ重要か）は [01-bernoulli-binomial-summary.md](01-bernoulli-binomial-summary.md) にあります。
+
 > **この単元の一次情報と位置づけ**
 > AI エージェント評価における「誤差棒」の起点となる一次情報は、Evan Miller, *"Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations"*（arXiv:2411.00640）です（[SPEC.md §1.3](https://github.com/dayaa-arch/proving-ground/blob/main/SPEC.md#L55)・[§7.2](https://github.com/dayaa-arch/proving-ground/blob/main/SPEC.md#L569) で参照）。二値割合の区間補正の原著は Edwin B. Wilson (1927)（[intervals.py](https://github.com/dayaa-arch/proving-ground/blob/main/src/proving_ground/stats/intervals.py#L56)）。
 >
